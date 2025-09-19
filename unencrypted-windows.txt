@@ -1,0 +1,1 @@
+sudo chntpw -i path to win/Windows/System32/config/SAM
